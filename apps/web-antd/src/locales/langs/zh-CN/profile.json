@@ -1,0 +1,21 @@
+{
+  "title": "个人中心",
+  "basicInfo": "基本信息",
+  "updateAvatar": "修改头像",
+  "changePassword": "修改密码",
+  "email": "邮箱",
+  "phone": "手机号",
+  "avatarFormatTips": "只能上传 JPG/PNG 格式的文件!",
+  "avatarSizeTips": "图片大小不能超过 2MB!",
+  "avatarUpdateSuccess": "头像上传成功",
+  "avatarUpdateFailed": "头像上传失败",
+  "uploadAvatar": "上传头像",
+  "avatarTips": "建议上传 200x200 或更大尺寸的 JPG/PNG 格式图片",
+  "oldPassword": "原密码",
+  "newPassword": "新密码",
+  "confirmPassword": "确认密码",
+  "passwordNotMatch": "两次输入的密码不一致",
+  "passwordUpdateSuccess": "密码修改成功",
+  "passwordUpdateFailed": "密码修改失败",
+  "updatePassword": "修改密码"
+}

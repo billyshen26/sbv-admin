@@ -1,0 +1,14 @@
+{
+  "title": "Config Management",
+  "list": "Config List",
+  "id": "Config ID",
+  "did": "Department ID",
+  "symbol": "Config Symbol",
+  "value": "Config Value",
+  "name": "Config Name",
+  "description": "Description",
+  "orderNo": "Order Number",
+  "createTime": "Create Time",
+  "updateTime": "Update Time",
+  "operation": "Operation"
+}

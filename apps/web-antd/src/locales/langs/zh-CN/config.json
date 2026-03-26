@@ -1,0 +1,14 @@
+{
+  "title": "配置管理",
+  "list": "配置列表",
+  "id": "配置ID",
+  "did": "机构ID",
+  "symbol": "配置标识",
+  "value": "配置值",
+  "name": "配置名",
+  "description": "描述",
+  "orderNo": "排序",
+  "createTime": "创建时间",
+  "updateTime": "更新时间",
+  "operation": "操作"
+}

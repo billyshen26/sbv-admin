@@ -1,0 +1,17 @@
+{
+  "title": "字典管理",
+  "list": "字典列表",
+  "id": "字典ID",
+  "did": "机构ID",
+  "pid": "父级ID",
+  "type": "字典类型",
+  "typeName": "字典类型名",
+  "value": "字典值",
+  "label": "字典名",
+  "icon": "图标",
+  "description": "描述",
+  "orderNo": "排序",
+  "createTime": "创建时间",
+  "updateTime": "更新时间",
+  "operation": "操作"
+}

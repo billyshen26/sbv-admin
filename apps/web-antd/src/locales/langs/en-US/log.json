@@ -1,0 +1,22 @@
+{
+  "title": "Log Management",
+  "list": "Log List",
+  "id": "Log ID",
+  "did": "Department ID",
+  "uid": "User ID",
+  "username": "Username",
+  "level": "Log Level",
+  "description": "Operation Description",
+  "reqParam": "Request Parameters",
+  "takeUpTime": "Take Up Time",
+  "method": "Operation Method",
+  "uri": "Request URL",
+  "ip": "Request IP",
+  "address": "Request Address",
+  "version": "Version",
+  "createTime": "Create Time",
+  "updateTime": "Update Time",
+  "operation": "Operation",
+  "levelBehavior": "Behavior Log",
+  "levelError": "Error Log"
+}

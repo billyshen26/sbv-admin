@@ -1,0 +1,17 @@
+{
+  "title": "Dict Management",
+  "list": "Dict List",
+  "id": "Dict ID",
+  "did": "Department ID",
+  "pid": "Parent ID",
+  "type": "Dict Type",
+  "typeName": "Dict Type Name",
+  "value": "Dict Value",
+  "label": "Dict Label",
+  "icon": "Icon",
+  "description": "Description",
+  "orderNo": "Order Number",
+  "createTime": "Create Time",
+  "updateTime": "Update Time",
+  "operation": "Operation"
+}

@@ -1,0 +1,22 @@
+{
+  "title": "日志管理",
+  "list": "日志列表",
+  "id": "日志ID",
+  "did": "机构ID",
+  "uid": "用户ID",
+  "username": "用户名",
+  "level": "日志等级",
+  "description": "操作描述",
+  "reqParam": "请求参数",
+  "takeUpTime": "耗时",
+  "method": "操作方法",
+  "uri": "请求URL",
+  "ip": "请求IP",
+  "address": "请求地址",
+  "version": "版本号",
+  "createTime": "创建时间",
+  "updateTime": "更新时间",
+  "operation": "操作",
+  "levelBehavior": "行为日志",
+  "levelError": "错误日志"
+}

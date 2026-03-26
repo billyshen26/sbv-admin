@@ -1,0 +1,21 @@
+{
+  "title": "Personal Center",
+  "basicInfo": "Basic Information",
+  "updateAvatar": "Update Avatar",
+  "changePassword": "Change Password",
+  "email": "Email",
+  "phone": "Phone",
+  "avatarFormatTips": "You can only upload JPG/PNG file!",
+  "avatarSizeTips": "Image must smaller than 2MB!",
+  "avatarUpdateSuccess": "Avatar uploaded successfully",
+  "avatarUpdateFailed": "Avatar upload failed",
+  "uploadAvatar": "Upload Avatar",
+  "avatarTips": "Recommend uploading JPG/PNG image with size 200x200 or larger",
+  "oldPassword": "Old Password",
+  "newPassword": "New Password",
+  "confirmPassword": "Confirm Password",
+  "passwordNotMatch": "The two passwords you entered do not match",
+  "passwordUpdateSuccess": "Password updated successfully",
+  "passwordUpdateFailed": "Password update failed",
+  "updatePassword": "Update Password"
+}
